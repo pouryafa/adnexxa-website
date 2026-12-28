@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adnexxa | ChatGPT Ads and Google Ads agency</title>
+  <meta name="description" content="Adnexxa runs ChatGPT Ads and Google Ads for Persian-speaking businesses with a company in a supported country. Enter your budget and start today.">
+  <meta name="theme-color" content="#08070a">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Adnexxa: be seen where people ask">
+  <meta property="og:description" content="ChatGPT Ads and Google Ads for Persian-speaking businesses, run by one team.">
+  <link rel="icon" href="assets/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+  <link rel="stylesheet" href="css/style.css?v=2">
+  <noscript><style>.scene{height:auto}.pin{position:static;height:auto}.sr{position:static;width:auto;height:auto;clip-path:none;font-size:64px;line-height:1.1}.budget,.contact{background:#fff1e8}</style></noscript>
+</head>
+<body>
+  <div class="stage" aria-hidden="true"><canvas id="light"></canvas><canvas id="ink"></canvas></div>
+
+  <header class="head">
+    <a class="logo" href="#top" aria-label="Adnexxa, back to top">
+      <svg viewBox="-114 -68 228 136" width="54" height="32" aria-hidden="true"><path d="M-100 0Q0 -116 100 0Q0 116 -100 0Z" fill="none" stroke="currentColor" stroke-width="13"/><path fill="#FF8A1F" fill-rule="evenodd" d="M-40 0A40 40 0 1 0 40 0A40 40 0 1 0 -40 0ZM-16 -21L23 0L-16 21V8L-4 0L-16 -8Z"/></svg>
+      Adnexxa
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#chatgpt-ads">ChatGPT Ads</a>
+      <a href="#google-ads">Google Ads</a>
+      <a href="#contact">Contact</a>
+      <a class="cta" href="#budget">Start today</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. Eye and projector -->
+    <section class="scene hero" id="top" data-sec="0">
+      <div class="pin" data-lit="0">
+        <h1>Be seen where people ask</h1>
+        <p>Ads on ChatGPT and Google for Persian-speaking businesses with a company in a supported country.</p>
+        <div class="actions"><a class="btn" href="#budget">Start today</a><a class="btn line" href="#about">Meet Adnexxa</a></div>
+      </div>
+    </section>
+
+    <!-- 2. About. The big headline words are drawn by js/projector.js; the h2s are for search engines and screen readers. -->
+    <section class="scene" data-sec="1">
+      <span class="anchor" id="about"></span>
+      <div class="pin">
+        <h2 class="sr">About Adnexxa</h2>
+        <div class="copy" data-lit="1">
+          <p class="lead" data-in="1">Ad, next generation.</p>
+          <p class="text" data-in="2">People used to search. Now they also ask AI. Adnexxa puts your company in front of them in both places, with ads in Persian, English or both, and one team running it all.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ChatGPT Ads -->
+    <section class="scene" data-sec="2">
+      <span class="anchor" id="chatgpt-ads"></span>
+      <div class="pin">
+        <h2 class="sr">ChatGPT Ads</h2>
+        <div class="copy" data-lit="2">
+          <p class="lead" data-in="1">Right under the ChatGPT answer.</p>
+          <div>
+            <p class="text" data-in="2">A clearly labeled ad with your title, image and link, shown when the conversation fits what you sell. We find the questions your buyers ask and write the ads for them.</p>
+            <div class="actions" data-in="3"><a class="btn" href="#budget" data-pick="gpt">Start with ChatGPT Ads</a><a class="btn line" href="#contact">Ask a question</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Google Ads -->
+    <section class="scene" data-sec="3">
+      <span class="anchor" id="google-ads"></span>
+      <div class="pin">
+        <h2 class="sr">Google Ads</h2>
+        <div class="copy" data-lit="3">
+          <p class="lead" data-in="1">There when they search, watch and shop.</p>
+          <div>
+            <p class="text" data-in="2">Search, YouTube, Shopping, Maps and Display, run with Google's AI campaigns. We set up clean tracking so your budget follows real customers, not clicks.</p>
+            <div class="actions" data-in="3"><a class="btn" href="#budget" data-pick="google">Start with Google Ads</a><a class="btn line" href="#contact">Ask a question</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Budget -->
+    <section class="budget" id="budget" data-sec="4">
+      <div class="budget-top">
+        <h2 class="title">Enter your budget and start today</h2>
+        <div>
+          <label for="amount">Monthly ad budget (USD)</label>
+          <div class="money"><span aria-hidden="true">$</span><input id="amount" type="text" inputmode="numeric" autocomplete="off" value="3,000"></div>
+        </div>
+      </div>
+      <div>
+        <input class="slide" id="budget-range" type="range" min="500" max="20000" step="100" value="3000" aria-label="Monthly ad budget slider">
+        <div class="scale"><span id="min">$500</span><span id="per-day">About $100 a day</span><span id="max">$20,000</span></div>
+      </div>
+      <div class="choices">
+        <fieldset>
+          <legend>Where should it go?</legend>
+          <div class="seg">
+            <button type="button" data-mode="gpt" aria-pressed="false">ChatGPT Ads</button>
+            <button type="button" data-mode="both" aria-pressed="true">Both</button>
+            <button type="button" data-mode="google" aria-pressed="false">Google Ads</button>
+          </div>
+          <p class="note" id="split"></p>
+        </fieldset>
+        <div>
+          <label for="country">Where is the company registered?</label>
+          <select id="country">
+            <option value="ae">United Arab Emirates</option>
+            <option value="tr">Turkey</option>
+            <option value="gb">United Kingdom</option>
+            <option value="ca">Canada</option>
+            <option value="us">United States</option>
+            <option value="iran">Iran</option>
+            <option value="other">Another country</option>
+          </select>
+          <label class="check"><input id="for-iran" type="checkbox"> The ads are for a person or company in Iran</label>
+        </div>
+        <div>
+          <button class="go" id="go" type="button">Start today</button>
+          <p class="note" id="go-note" role="status"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Contact -->
+    <section class="contact" id="contact" data-sec="5">
+      <div>
+        <div class="eye-box" id="eye-box"></div>
+        <h2 class="title">Any questions or concerns? Reach out to us</h2>
+      </div>
+      <form class="form" id="contact-form">
+        <div><label for="name">Name</label><input id="name" name="name" autocomplete="name" required></div>
+        <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+        <div><label for="message">Your question</label><textarea id="message" name="message" rows="3" required></textarea></div>
+        <button type="submit">Send your question</button>
+        <p id="sent" role="status"></p>
+        <p id="direct" hidden></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="foot"><strong>Adnexxa</strong><span>Independent agency, not affiliated with OpenAI or Google. Product names belong to their owners.</span></footer>
+
+  <script src="js/config.js?v=2"></script>
+  <script src="js/projector.js?v=2"></script>
+  <script src="js/main.js?v=2"></script>
+</body>
+</html>
